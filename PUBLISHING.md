@@ -63,11 +63,11 @@
 ### 1. Test Installation Locally
 
 ```bash
-# In form-forge directory
+# In reactive-form-forge directory
 npm pack
 
 # In test project
-npm install /path/to/form-forge-1.0.0.tgz
+npm install /path/to/reactive-form-forge-1.0.0.tgz
 ```
 
 ### 2. Update Repository URLs
@@ -77,12 +77,12 @@ In `package.json`, update:
 ```json
 "repository": {
   "type": "git",
-  "url": "https://github.com/YOUR_USERNAME/form-forge.git"
+  "url": "https://github.com/YOUR_USERNAME/reactive-form-forge.git"
 },
 "bugs": {
-  "url": "https://github.com/YOUR_USERNAME/form-forge/issues"
+  "url": "https://github.com/YOUR_USERNAME/reactive-form-forge/issues"
 },
-"homepage": "https://github.com/YOUR_USERNAME/form-forge#readme"
+"homepage": "https://github.com/YOUR_USERNAME/reactive-form-forge#readme"
 ```
 
 ### 3. Create Git Repository
@@ -92,7 +92,7 @@ git init
 git add .
 git commit -m "Initial release v1.0.0"
 git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/form-forge.git
+git remote add origin https://github.com/YOUR_USERNAME/reactive-form-forge.git
 git push -u origin main
 ```
 
@@ -131,10 +131,10 @@ npm publish --access public
 
 ```bash
 # Check on npm
-npm info form-forge
+npm info reactive-form-forge
 
 # Test installation
-npm install form-forge
+npm install reactive-form-forge
 ```
 
 ---

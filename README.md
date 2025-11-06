@@ -20,11 +20,11 @@ A flexible, type-safe form library for React with responsive grid system and Zod
 ## Installation
 
 ```bash
-npm install form-forge zod react react-dom
+npm install reactive-form-forge zod react react-dom
 # or
-yarn add form-forge zod react react-dom
+yarn add reactive-form-forge zod react react-dom
 # or
-bun add form-forge zod react react-dom
+bun add reactive-form-forge zod react react-dom
 ```
 
 **Peer Dependencies:**
@@ -37,19 +37,23 @@ bun add form-forge zod react react-dom
 
 ```tsx
 // Core Hooks
-import { useForm, useDebounce } from "form-forge"
+import { useForm, useDebounce } from "reactive-form-forge"
 
 // Form Context
-import { FormProvider, useFormContext, useSafeFormContext } from "form-forge"
+import {
+  FormProvider,
+  useFormContext,
+  useSafeFormContext,
+} from "reactive-form-forge"
 
 // Components
-import { Form, FormModule, FormDialog } from "form-forge"
+import { Form, FormModule, FormDialog } from "reactive-form-forge"
 
 // Grid System
-import { GridRow, GridCol } from "form-forge"
+import { GridRow, GridCol } from "reactive-form-forge"
 
 // Utilities
-import { validators, patterns } from "form-forge"
+import { validators, patterns } from "reactive-form-forge"
 ```
 
 **Pre-built Validators:**
@@ -72,7 +76,7 @@ import { validators, patterns } from "form-forge"
 ### Basic Form with useForm Hook
 
 ```tsx
-import { useForm, Form, GridRow, GridCol } from "form-forge"
+import { useForm, Form, GridRow, GridCol } from "reactive-form-forge"
 import { z } from "zod"
 
 // Define your validation schema
@@ -148,8 +152,8 @@ function MyForm() {
 Access form state anywhere in your component tree without prop drilling:
 
 ```tsx
-import { FormProvider, useFormContext } from "form-forge"
-import { useForm } from "form-forge"
+import { FormProvider, useFormContext } from "reactive-form-forge"
+import { useForm } from "reactive-form-forge"
 import { z } from "zod"
 
 const schema = z.object({
@@ -199,7 +203,7 @@ function MyForm() {
 Validate individual fields as users type or on blur:
 
 ```tsx
-import { useForm } from "form-forge"
+import { useForm } from "reactive-form-forge"
 import { z } from "zod"
 
 const schema = z.object({
@@ -251,7 +255,7 @@ function MyForm() {
 Validate against APIs (check username availability, validate coupon codes, etc.):
 
 ```tsx
-import { useForm } from "form-forge"
+import { useForm } from "reactive-form-forge"
 import { z } from "zod"
 
 const schema = z.object({
@@ -298,7 +302,7 @@ function MyForm() {
 FormModule provides a pre-built form with submit and reset buttons:
 
 ```tsx
-import { FormModule } from "form-forge"
+import { FormModule } from "reactive-form-forge"
 import { z } from "zod"
 import { useRef } from "react"
 
@@ -346,7 +350,7 @@ function MyFormModule() {
 ### Using FormDialog
 
 ```tsx
-import { FormDialog } from "form-forge"
+import { FormDialog } from "reactive-form-forge"
 import { z } from "zod"
 import { useRef } from "react"
 
@@ -417,7 +421,7 @@ Form Forge is UI-agnostic and works seamlessly with any UI library:
 
 ```tsx
 import { TextField, Button } from "@mui/material"
-import { useForm } from "form-forge"
+import { useForm } from "reactive-form-forge"
 import { z } from "zod"
 
 const schema = z.object({
@@ -473,7 +477,7 @@ function MaterialForm() {
 
 ```tsx
 import { Form, Input, Button } from "antd"
-import { useForm } from "form-forge"
+import { useForm } from "reactive-form-forge"
 import { z } from "zod"
 
 const schema = z.object({
@@ -516,7 +520,7 @@ import {
   FormLabel,
   FormErrorMessage,
 } from "@chakra-ui/react"
-import { useForm } from "form-forge"
+import { useForm } from "reactive-form-forge"
 import { z } from "zod"
 
 const schema = z.object({
@@ -596,7 +600,7 @@ await validateAsync("username", async (value) => {
 **FormProvider**
 
 ```tsx
-import { FormProvider, useFormContext } from "form-forge"
+import { FormProvider, useFormContext } from "reactive-form-forge"
 ;<FormProvider value={formHook}>
   {/* Any nested component can access form state */}
   <YourComponents />
@@ -677,7 +681,7 @@ Both components automatically wrap your form with `FormProvider`, so nested comp
 ### Real-Time Username Validation
 
 ```tsx
-import { useForm, useDebounce } from "form-forge"
+import { useForm, useDebounce } from "reactive-form-forge"
 import { z } from "zod"
 import { useEffect } from "react"
 
@@ -722,8 +726,8 @@ function SignupForm() {
 ### Multi-Step Form with Context
 
 ```tsx
-import { FormProvider, useFormContext } from "form-forge"
-import { useForm } from "form-forge"
+import { FormProvider, useFormContext } from "reactive-form-forge"
+import { useForm } from "reactive-form-forge"
 import { z } from "zod"
 import { useState } from "react"
 
@@ -784,7 +788,7 @@ function MultiStepForm() {
 ### Conditional Validation
 
 ```tsx
-import { useForm } from "form-forge"
+import { useForm } from "reactive-form-forge"
 import { z } from "zod"
 
 const createSchema = (requireShipping: boolean) =>
@@ -860,7 +864,7 @@ const debouncedValue = useDebounce(values.username, 500)
 ### ✅ Use Pre-built Validators
 
 ```tsx
-import { validators } from "form-forge"
+import { validators } from "reactive-form-forge"
 
 const schema = z.object({
   email: validators.email,

@@ -7,8 +7,8 @@ Thank you for your interest in contributing to Form Forge! This document provide
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/form-forge.git
-cd form-forge
+git clone https://github.com/GladeyMs/reactive-form-forge.git
+cd reactive-form-forge
 ```
 
 2. Install dependencies:
@@ -26,7 +26,7 @@ bun run build
 ## Project Structure
 
 ```
-form-forge/
+reactive-form-forge/
 ├── src/
 │   ├── components/
 │   │   ├── Form/          # Main form component

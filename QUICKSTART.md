@@ -5,7 +5,7 @@ Get up and running with Form Forge in minutes!
 ## Installation
 
 ```bash
-npm install form-forge zod react
+npm install reactive-form-forge zod react
 ```
 
 ## Basic Example
@@ -29,7 +29,7 @@ type FormValues = z.infer<typeof schema>
 ### Step 2: Use the Hook
 
 ```tsx
-import { useForm } from "form-forge"
+import { useForm } from "reactive-form-forge"
 
 function MyForm() {
   const { values, errors, handleChange, handleSubmit } = useForm<FormValues>(
@@ -79,7 +79,7 @@ return <Form form={formConfig} />
 Form Forge includes common validators:
 
 ```tsx
-import { validators, schemaPatterns } from "form-forge"
+import { validators, schemaPatterns } from "reactive-form-forge"
 
 // Use individual validators
 const mySchema = z.object({
@@ -97,8 +97,7 @@ const loginSchema = schemaPatterns.userLogin
 For forms with submit buttons included:
 
 ```tsx
-import { FormModule } from "form-forge"
-
+import { FormModule } from "reactive-form-forge"
 ;<FormModule
   handleForm={({ handleChange, values, errors }) => [
     // Your form config
@@ -115,8 +114,7 @@ import { FormModule } from "form-forge"
 Create responsive layouts easily:
 
 ```tsx
-import { GridRow, GridCol } from "form-forge"
-
+import { GridRow, GridCol } from "reactive-form-forge"
 ;<GridRow
   columns={12}
   gap="1rem"
@@ -137,7 +135,7 @@ import { GridRow, GridCol } from "form-forge"
 Create form dialogs with one component:
 
 ```tsx
-import { FormDialog } from "form-forge"
+import { FormDialog } from "reactive-form-forge"
 import { useRef } from "react"
 
 function MyComponent() {

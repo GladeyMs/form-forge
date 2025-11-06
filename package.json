@@ -1,5 +1,5 @@
 {
-  "name": "form-forge",
+  "name": "reactive-form-forge",
   "version": "1.0.0",
   "description": "A flexible, type-safe form library for React with field-level validation, async validation, form context, and Zod schema validation. UI-agnostic and works with any component library.",
   "main": "dist/index.cjs",
@@ -44,12 +44,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/GladeyMs/form-forge.git"
+    "url": "https://github.com/GladeyMs/reactive-form-forge.git"
   },
   "bugs": {
-    "url": "https://github.com/GladeyMs/form-forge/issues"
+    "url": "https://github.com/GladeyMs/reactive-form-forge/issues"
   },
-  "homepage": "https://github.com/GladeyMs/form-forge#readme",
+  "homepage": "https://github.com/GladeyMs/reactive-form-forge#readme",
   "files": [
     "dist",
     "README.md",

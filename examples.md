@@ -18,7 +18,7 @@ Quick copy-paste examples to get you started.
 Simple form with email and password validation:
 
 ```tsx
-import { useForm } from "form-forge"
+import { useForm } from "reactive-form-forge"
 import { z } from "zod"
 
 const schema = z.object({
@@ -78,7 +78,7 @@ Beautiful form using Material-UI components:
 
 ```tsx
 import { TextField, Button, Stack } from "@mui/material"
-import { useForm } from "form-forge"
+import { useForm } from "reactive-form-forge"
 import { z } from "zod"
 
 const schema = z.object({
@@ -154,7 +154,7 @@ function ContactForm() {
 Show errors only after the user leaves a field:
 
 ```tsx
-import { useForm } from "form-forge"
+import { useForm } from "reactive-form-forge"
 import { z } from "zod"
 
 const schema = z.object({
@@ -218,7 +218,7 @@ function SignupForm() {
 Real-time username availability checking:
 
 ```tsx
-import { useForm, useDebounce } from "form-forge"
+import { useForm, useDebounce } from "reactive-form-forge"
 import { z } from "zod"
 import { useEffect, useState } from "react"
 
@@ -282,8 +282,8 @@ function UsernameForm() {
 Use Form Context to share state across steps:
 
 ```tsx
-import { FormProvider, useFormContext } from "form-forge"
-import { useForm } from "form-forge"
+import { FormProvider, useFormContext } from "reactive-form-forge"
+import { useForm } from "reactive-form-forge"
 import { z } from "zod"
 import { useState } from "react"
 
@@ -423,7 +423,7 @@ function MultiStepForm() {
 Responsive form using the built-in grid system:
 
 ```tsx
-import { useForm, GridRow, GridCol } from "form-forge"
+import { useForm, GridRow, GridCol } from "reactive-form-forge"
 import { z } from "zod"
 
 const schema = z.object({
@@ -562,4 +562,4 @@ Check out the [README](./README.md) for more advanced patterns including:
 - FormModule and FormDialog components
 - Best practices
 
-Have a specific use case? [Open an issue](https://github.com/yourusername/form-forge/issues) and we'll add an example!
+Have a specific use case? [Open an issue](https://github.com/GladeyMs/reactive-form-forge/issues) and we'll add an example!

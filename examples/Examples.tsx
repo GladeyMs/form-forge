@@ -1,4 +1,3 @@
-import React from "react"
 import type { ChangeEvent } from "react"
 import { useForm, Form, FormModule, FormDialog, GridRow, GridCol } from "../src"
 import { z } from "zod"

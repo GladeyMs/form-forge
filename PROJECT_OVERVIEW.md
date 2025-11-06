@@ -3,7 +3,7 @@
 ## 📁 Project Structure
 
 ```
-form-forge/
+reactive-form-forge/
 ├── src/
 │   ├── components/
 │   │   ├── Form/
@@ -110,7 +110,7 @@ Responsive layout without UI framework dependencies:
 Common validation schemas ready to use:
 
 ```tsx
-import { validators, patterns } from "form-forge"
+import { validators, patterns } from "reactive-form-forge"
 
 // Individual validators
 validators.email

@@ -279,7 +279,7 @@ interface DialogConfig {
 Pre-built Zod validators:
 
 ```tsx
-import { validators } from "form-forge"
+import { validators } from "reactive-form-forge"
 
 validators.email // Email validation
 validators.url // URL validation
@@ -323,7 +323,7 @@ stringToNumber
 Pre-built complete schemas:
 
 ```tsx
-import { schemaPatterns } from "form-forge"
+import { schemaPatterns } from "reactive-form-forge"
 
 schemaPatterns.userRegistration // User signup form
 schemaPatterns.userLogin // Login form

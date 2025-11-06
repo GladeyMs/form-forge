@@ -176,7 +176,7 @@ export const schemaPatterns = {
 /**
  * Example usage:
  *
- * import { validators, schemaPatterns } from 'form-forge/validators'
+ * import { validators, schemaPatterns } from 'reactive-form-forge/validators'
  *
  * const mySchema = z.object({
  *   email: validators.email,
