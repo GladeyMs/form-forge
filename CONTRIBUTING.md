@@ -1,6 +1,6 @@
-# Contributing to Form Forge
+# Contributing to Reactive Form Forge
 
-Thank you for your interest in contributing to Form Forge! This document provides guidelines and information for contributors.
+Thank you for your interest in contributing to Reactive Form Forge! This document provides guidelines and information for contributors.
 
 ## Development Setup
 

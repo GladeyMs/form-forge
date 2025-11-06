@@ -1,6 +1,6 @@
 # API Documentation
 
-Complete API reference for Form Forge.
+Complete API reference for Reactive Form Forge.
 
 ## Table of Contents
 

@@ -1,6 +1,6 @@
 # Tests
 
-This directory contains tests for the Form Forge library using Vitest and React Testing Library.
+This directory contains tests for the Reactive Form Forge library using Vitest and React Testing Library.
 
 ## Running Tests
 

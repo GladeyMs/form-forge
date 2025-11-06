@@ -1,6 +1,6 @@
-# Quick Start Guide - Form Forge
+# Quick Start Guide - Reactive Form Forge
 
-Get up and running with Form Forge in minutes!
+Get up and running with Reactive Form Forge in minutes!
 
 ## Installation
 
@@ -76,7 +76,7 @@ return <Form form={formConfig} />
 
 ## Using Pre-built Validators
 
-Form Forge includes common validators:
+Reactive Form Forge includes common validators:
 
 ```tsx
 import { validators, schemaPatterns } from "reactive-form-forge"
@@ -199,7 +199,7 @@ if (validate()) {
 
 ## TypeScript Tips
 
-Form Forge is fully typed. Use type inference:
+Reactive Form Forge is fully typed. Use type inference:
 
 ```tsx
 type FormValues = z.infer<typeof schema>

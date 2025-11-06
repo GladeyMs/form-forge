@@ -1,4 +1,4 @@
-# Form Forge - Complete Project Overview
+# Reactive Form Forge - Complete Project Overview
 
 ## 📁 Project Structure
 
@@ -417,7 +417,7 @@ MIT © Apisek Boonsawathirun
 
 ## 🎉 Summary
 
-**Form Forge** is a modern, type-safe form library that focuses on state management and validation, letting you use your preferred UI components. With features like field-level validation, async validation, and form context, it provides everything you need to build complex forms without the complexity.
+**Reactive Form Forge** is a modern, type-safe form library that focuses on state management and validation, letting you use your preferred UI components. With features like field-level validation, async validation, and form context, it provides everything you need to build complex forms without the complexity.
 
 **Key Differentiators:**
 

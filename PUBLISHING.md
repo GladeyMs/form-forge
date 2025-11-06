@@ -1,4 +1,4 @@
-# Form Forge - Publishing Checklist
+# Reactive Form Forge - Publishing Checklist
 
 ## ✅ What's Been Completed
 
@@ -101,7 +101,7 @@ git push -u origin main
 1. Go to GitHub repository
 2. Click "Releases" → "Create a new release"
 3. Tag: `v1.0.0`
-4. Title: `Form Forge v1.0.0`
+4. Title: `Reactive Form Forge v1.0.0`
 5. Copy content from `CHANGELOG.md`
 6. Publish release
 
@@ -123,7 +123,7 @@ npm publish --access public
 1. Go to GitHub repository
 2. Click "Releases" → "Create a new release"
 3. Tag: `v1.0.0`
-4. Title: `Form Forge v1.0.0`
+4. Title: `Reactive Form Forge v1.0.0`
 5. Copy content from `CHANGELOG.md`
 6. Publish release
 
@@ -168,7 +168,7 @@ npm install reactive-form-forge
 
 ### UI-Agnostic Design
 
-Unlike Formik or React Hook Form which have opinions about UI, Form Forge focuses purely on state management. Works with:
+Unlike Formik or React Hook Form which have opinions about UI, Reactive Form Forge focuses purely on state management. Works with:
 
 - Material-UI
 - Ant Design

@@ -1,4 +1,4 @@
-# Form Forge 🔥
+# Reactive Form Forge 🔥
 
 A flexible, type-safe form library for React with responsive grid system and Zod validation.
 
@@ -415,7 +415,7 @@ function MyFormDialog() {
 
 ## Integration with UI Libraries
 
-Form Forge is UI-agnostic and works seamlessly with any UI library:
+Reactive Form Forge is UI-agnostic and works seamlessly with any UI library:
 
 ### With Material-UI
 
@@ -910,7 +910,7 @@ onBlur={() => validateField("email")}
 
 ## Testing
 
-Form Forge includes a comprehensive test suite using Vitest and React Testing Library.
+Reactive Form Forge includes a comprehensive test suite using Vitest and React Testing Library.
 
 ```bash
 # Run tests
