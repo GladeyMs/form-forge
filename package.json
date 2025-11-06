@@ -1,0 +1,94 @@
+{
+  "name": "form-forge",
+  "version": "1.0.0",
+  "description": "A flexible, type-safe form library for React with field-level validation, async validation, form context, and Zod schema validation. UI-agnostic and works with any component library.",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "author": "Apisek Boonsawathirun",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "form",
+    "validation",
+    "zod",
+    "react",
+    "grid",
+    "responsive",
+    "typescript",
+    "form-validation",
+    "react-forms",
+    "schema-validation",
+    "form-builder",
+    "async-validation",
+    "field-validation",
+    "form-context",
+    "react-hook-form",
+    "formik",
+    "mui",
+    "material-ui",
+    "ant-design",
+    "chakra-ui",
+    "ui-agnostic"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GladeyMs/form-forge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GladeyMs/form-forge/issues"
+  },
+  "homepage": "https://github.com/GladeyMs/form-forge#readme",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "prepublishOnly": "bun run typecheck && bun run test && bun run build"
+  },
+  "sideEffects": [
+    "*.css"
+  ],
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^14.6.1",
+    "@types/bun": "latest",
+    "@types/react": "^19.2.0",
+    "@vitejs/plugin-react": "^5.1.0",
+    "jsdom": "^27.1.0",
+    "react-dom": "^19.2.0",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.7"
+  },
+  "peerDependencies": {
+    "react": "^19.2.0",
+    "zod": "^3.22.0"
+  },
+  "dependencies": {
+    "zod": "^4.1.12"
+  }
+}

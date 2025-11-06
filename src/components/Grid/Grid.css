@@ -1,0 +1,69 @@
+/* Grid Row Responsive Styles */
+.grid-row[data-responsive="true"] {
+  --grid-columns: var(--grid-xs);
+}
+
+@media (min-width: 576px) {
+  .grid-row[data-responsive="true"] {
+    --grid-columns: var(--grid-sm);
+  }
+}
+
+@media (min-width: 768px) {
+  .grid-row[data-responsive="true"] {
+    --grid-columns: var(--grid-md);
+  }
+}
+
+@media (min-width: 992px) {
+  .grid-row[data-responsive="true"] {
+    --grid-columns: var(--grid-lg);
+  }
+}
+
+@media (min-width: 1200px) {
+  .grid-row[data-responsive="true"] {
+    --grid-columns: var(--grid-xl);
+  }
+}
+
+@media (min-width: 1400px) {
+  .grid-row[data-responsive="true"] {
+    --grid-columns: var(--grid-xxl);
+  }
+}
+
+/* Grid Col Responsive Styles */
+.grid-col[data-responsive="true"] {
+  --col-span: var(--col-xs);
+}
+
+@media (min-width: 576px) {
+  .grid-col[data-responsive="true"] {
+    --col-span: var(--col-sm);
+  }
+}
+
+@media (min-width: 768px) {
+  .grid-col[data-responsive="true"] {
+    --col-span: var(--col-md);
+  }
+}
+
+@media (min-width: 992px) {
+  .grid-col[data-responsive="true"] {
+    --col-span: var(--col-lg);
+  }
+}
+
+@media (min-width: 1200px) {
+  .grid-col[data-responsive="true"] {
+    --col-span: var(--col-xl);
+  }
+}
+
+@media (min-width: 1400px) {
+  .grid-col[data-responsive="true"] {
+    --col-span: var(--col-xxl);
+  }
+}
